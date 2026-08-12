@@ -1,3 +1,0 @@
-SIH Practice Project
-Team: StackVish
-Version: 1.0
